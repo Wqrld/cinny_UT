@@ -1,4 +1,4 @@
-const MATRIX_TO_BASE = 'https://matrix.to';
+const MATRIX_TO_BASE = 'https://matrix.eemcs.utwente.nl';
 
 export const getMatrixToUser = (userId: string): string => `${MATRIX_TO_BASE}/#/${userId}`;
 

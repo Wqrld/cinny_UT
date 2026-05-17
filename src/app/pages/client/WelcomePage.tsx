@@ -1,7 +1,9 @@
 import React from 'react';
 import { Box, Button, Icon, Icons, Text, config, toRem } from 'folds';
 import { Page, PageHero, PageHeroSection } from '../../components/page';
-import CinnySVG from '../../../../public/res/svg/cinny.svg';
+import { ThemeKind, useSystemThemeKind } from '../../hooks/useTheme';
+import UTLogoBlack from '../../../../public/res/ut/UT_Logo_2400_Sta_Black_EN.png';
+import UTLogoWhite from '../../../../public/res/ut/UT_Logo_2400_Sta_White_EN.png';
 
 export function WelcomePage() {
   return (
@@ -14,11 +16,11 @@ export function WelcomePage() {
       >
         <PageHeroSection>
           <PageHero
-            icon={<img width="70" height="70" src={CinnySVG} alt="Cinny Logo" />}
-            title="Welcome to Cinny"
+            icon={<img height="70" src={useSystemThemeKind() === ThemeKind.Light ? UTLogoBlack : UTLogoWhite} alt="UT Logo" />}
+            title="Welcome to the EEMCS matrix client"
             subTitle={
               <span>
-                Yet another matrix client.{' '}
+                Using Cinny {' '}
                 <a
                   href="https://github.com/cinnyapp/cinny/releases"
                   target="_blank"
@@ -44,14 +46,12 @@ export function WelcomePage() {
                 </Button>
                 <Button
                   as="a"
-                  href="https://cinny.in/#sponsor"
-                  target="_blank"
-                  rel="noreferrer noopener"
+                  href="https://chat.eemcs.utwente.nl/home/%23help%3Amatrix.eemcs.utwente.nl"
                   fill="Soft"
-                  before={<Icon size="200" src={Icons.Heart} />}
+                  before={<Icon size="200" src={Icons.Mail} />}
                 >
                   <Text as="span" size="B400" truncate>
-                    Support
+                    Help
                   </Text>
                 </Button>
               </Box>

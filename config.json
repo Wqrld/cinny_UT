@@ -1,27 +1,19 @@
 {
-  "defaultHomeserver": 1,
-  "homeserverList": ["converser.eu", "matrix.org", "mozilla.org", "unredacted.org", "xmr.se"],
-  "allowCustomHomeservers": true,
+  "defaultHomeserver": 0,
+  "homeserverList": ["matrix.eemcs.utwente.nl"],
+  "allowCustomHomeservers": false,
 
   "featuredCommunities": {
     "openAsDefault": false,
     "spaces": [
-      "#cinny:matrix.org",
-      "#community:matrix.org",
-      "#space:unredacted.org",
-      "#librewolf-community:matrix.org",
-      "#stickers-and-emojis:tastytea.de",
-      "#videogames:waywardinn.com",
-      "#science-space:matrix.org",
-      "#libregaming-games:tchncs.de",
-      "#mathematics-on:matrix.org"
+      "#inter-actief:inter-actief.net"
     ],
     "rooms": [
-      "#tuwunel:grin.hu",
-      "#freesoftware:matrix.org",
-      "#gentoo:matrix.org"
+      "#scintilla:utwente.io",
+      "#ia:inter-actief.net",
+      "#snt:utwente.io"
     ],
-    "servers": ["matrixrooms.info", "matrix.org", "mozilla.org", "unredacted.org"]
+    "servers": ["matrix.eemcs.utwente.nl", "utwente.io", "inter-actief.net"]
   },
 
   "hashRouter": {
