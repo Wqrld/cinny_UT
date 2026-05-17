@@ -1,0 +1,5 @@
+# Contact for security-related questions
+# Luc Haaijer (University of Twente)
+Contact: mailto:l.f.haaijer@student.utwente.nl
+Expires: 2027-01-01T00:00:00.000
+# For important queries with no response within 48 hours, contact cert [at] utwente.nl

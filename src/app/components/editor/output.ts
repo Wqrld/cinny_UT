@@ -68,7 +68,7 @@ const elementToCustomHtml = (node: CustomElement, children: string): string => {
         fragment += `?${node.viaServers.map((server) => `via=${server}`).join('&')}`;
       }
 
-      const matrixTo = `https://matrix.to/#/${fragment}`;
+      const matrixTo = `https://matrix.eemcs.utwente.nl/#/${fragment}`;
       return `<a href="${encodeURI(matrixTo)}">${sanitizeText(node.name)}</a>`;
     }
     case BlockType.Emoticon:
